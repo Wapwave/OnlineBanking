@@ -1,0 +1,73 @@
+{
+    "user": {
+        "name": "Alexander Knight",
+        "memberSince": "2021",
+        "tier": "Platinum"
+    },
+    "accounts": [
+        {
+            "id": "ACC-001",
+            "type": "Personal Checking",
+            "balance": 12450.85,
+            "accountNumber": "•••• 4421",
+            "status": "Active"
+        },
+        {
+            "id": "ACC-002",
+            "type": "Savings High-Yield",
+            "balance": 45000.00,
+            "accountNumber": "•••• 8829",
+            "status": "Active"
+        },
+        {
+            "id": "ACC-003",
+            "type": "Credit Card - Black",
+            "balance": -1240.20,
+            "limit": 10000,
+            "accountNumber": "•••• 1102",
+            "status": "Active"
+        }
+    ],
+    "transactions": [
+        {
+            "id": "TX-101",
+            "date": "2026-02-18",
+            "description": "Starbucks Coffee",
+            "category": "Food & Drink",
+            "amount": -5.45,
+            "status": "Completed"
+        },
+        {
+            "id": "TX-102",
+            "date": "2026-02-17",
+            "description": "Employer Payroll",
+            "category": "Income",
+            "amount": 3200.00,
+            "status": "Completed"
+        },
+        {
+            "id": "TX-103",
+            "date": "2026-02-17",
+            "description": "Amazon.com Marketplace",
+            "category": "Shopping",
+            "amount": -142.99,
+            "status": "Pending"
+        },
+        {
+            "id": "TX-104",
+            "date": "2026-02-15",
+            "description": "Monthly Rent Payment",
+            "category": "Housing",
+            "amount": -1800.00,
+            "status": "Completed"
+        },
+        {
+            "id": "TX-105",
+            "date": "2026-02-12",
+            "description": "Netflix Subscription",
+            "category": "Entertainment",
+            "amount": -15.99,
+            "status": "Completed"
+        }
+    ]
+}
